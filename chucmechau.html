@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thiệp 20/10 Tặng Mẹ Châu 💐</title>
+<style>
+  * {margin: 0; padding: 0; box-sizing: border-box;}
+  body, html {
+    width: 100%;
+    height: 100%;
+    font-family: 'Comic Sans MS', cursive;
+    background-color: #fff;
+    overflow: hidden;
+  }
+
+  /* --- TRANG 1: ẢNH VÀ NÚT MỞ THƯ --- */
+  .pointing-area {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+  }
+
+  #userPhoto {
+    max-height: 90vh;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  }
+
+  #openBtn {
+    position: absolute;
+    top: 62%;
+    left: 57%;
+    transform: translate(-50%, -50%);
+    background-color: #ff4b5c;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 75, 92, 0.6);
+    transition: 0.3s;
+  }
+
+  #openBtn:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+
+  /* --- TRANG 2: THƯ --- */
+  .letter-page {
+    position: fixed;
+    inset: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe9ec, #fff);
+    z-index: 10;
+  }
+
+  .letter {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    width: 80%;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(255, 80, 120, 0.4);
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  .letter h2 {
+    color: #ff4b5c;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+
+  .letter p {
+    font-size: 1.1rem;
+    color: #444;
+    line-height: 1.6;
+  }
+
+  .signature {
+    margin-top: 25px;
+    font-weight: bold;
+    color: #555;
+  }
+
+  #nextBtn {
+    margin-top: 25px;
+    background-color: #ff4b5c;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 24px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  #nextBtn:hover { transform: scale(1.1); }
+
+  /* --- TRANG 3: TRÁI TIM 4D CHẤM BI DÀY --- */
+  .heart-page {
+    position: fixed;
+    inset: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #fff5f6, #ffe0e5);
+    overflow: hidden;
+  }
+
+  .heart {
+    position: relative;
+    width: 160px;
+    height: 140px;
+    background: radial-gradient(circle at 30% 30%, #ff5f6d, #ff2e63);
+    clip-path: path('M 75 0 C 25 -40 -50 50 75 140 C 200 50 125 -40 75 0 Z');
+    animation: beat 1.5s infinite;
+    filter: drop-shadow(0 0 20px rgba(255,75,92,0.6));
+  }
+
+  .heart::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle, rgba(255,255,255,0.4) 20%, transparent 60%) repeat;
+    background-size: 6px 6px;
+    opacity: 0.6;
+    border-radius: 50%;
+  }
+
+  @keyframes beat {
+    0%, 100% {
+      transform: scale(1);
+      filter: drop-shadow(0 0 15px rgba(255,75,92,0.6));
+    }
+    50% {
+      transform: scale(1.15);
+      filter: drop-shadow(0 0 30px rgba(255,75,92,0.9));
+    }
+  }
+
+  /* --- LỜI CHÚC RƠI --- */
+  .wish {
+    position: absolute;
+    top: -50px;
+    font-size: 1.2rem;
+    color: #ff4b5c;
+    font-weight: bold;
+    opacity: 0.9;
+    animation: fall 4s linear forwards;
+  }
+
+  @keyframes fall {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(110vh); opacity: 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TRANG 1 -->
+<div class="pointing-area" id="page1">
+  <img id="userPhoto" src="chitay.jpg" alt="Tôi đang chỉ tay">
+  <button id="openBtn">Chào quý cô, mời quý cô mở thư bằng cách ấn vào đây 💌</button>
+</div>
+
+<!-- TRANG 2 -->
+<div class="letter-page" id="page2">
+  <div class="letter">
+    <h2>Gửi mẹ Châu yêu dấu 🌸</h2>
+    <p>
+      Chúc quý cô của con 20/10 vui vẻe 💐<br>
+      Con chúc hơi trễ nhưng đầu tư rất nhiều mong quý cô không chê 😚<br>
+      Chúc cho quý cô có một ngày hạnh phúc trọn vẹn, ăn uống đầy đủ<br>
+      và trẻ mãi không già 💕
+    </p>
+    <div class="signature">— Con trai của mẹ, Lê Quân Anh 💖</div>
+    <button id="nextBtn">Tiếp tục ❤️</button>
+  </div>
+</div>
+
+<!-- TRANG 3 -->
+<div class="heart-page" id="page3">
+  <div class="heart"></div>
+</div>
+
+<script>
+  const page1 = document.getElementById("page1");
+  const page2 = document.getElementById("page2");
+  const page3 = document.getElementById("page3");
+
+  document.getElementById("openBtn").addEventListener("click", () => {
+    page1.style.display = "none";
+    page2.style.display = "flex";
+  });
+
+  document.getElementById("nextBtn").addEventListener("click", () => {
+    page2.style.display = "none";
+    page3.style.display = "flex";
+    rainWishes();
+  });
+
+  function rainWishes() {
+    const wishes = [
+      "Yêu mẹ Châu nhiều 💖",
+      "Mẹ Châu xinh đẹp 🌹",
+      "Luôn vui vẻ nhé mẹ 💫",
+      "Con thương mẹ nhất 💕",
+      "20/10 hạnh phúc nha mẹ 🌸"
+    ];
+
+    let delay = 0;
+    for (let i = 0; i < 40; i++) {
+      const wish = document.createElement("div");
+      wish.className = "wish";
+      wish.textContent = wishes[Math.floor(Math.random() * wishes.length)];
+      wish.style.left = Math.random() * 100 + "vw";
+      wish.style.animationDelay = delay + "s";
+      wish.style.fontSize = (Math.random() * 0.8 + 1) + "rem";
+      page3.appendChild(wish);
+
+      setTimeout(() => wish.remove(), 4500 + delay * 1000);
+      delay += 0.2;
+    }
+  }
+</script>
+
+</body>
+</html>
